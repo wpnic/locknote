@@ -1,0 +1,180 @@
+﻿<phone:PhoneApplicationPage
+    x:Class="LockNote.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:phone="clr-namespace:Microsoft.Phone.Controls;assembly=Microsoft.Phone"
+    xmlns:toolkit="clr-namespace:Microsoft.Phone.Controls;assembly=Microsoft.Phone.Controls.Toolkit"
+    xmlns:shell="clr-namespace:Microsoft.Phone.Shell;assembly=Microsoft.Phone"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    FontFamily="{StaticResource PhoneFontFamilyNormal}"
+    FontSize="{StaticResource PhoneFontSizeNormal}"
+    Foreground="{StaticResource PhoneForegroundBrush}"
+    SupportedOrientations="Portrait"
+    Orientation="Portrait"
+    shell:SystemTray.ForegroundColor="White"
+    shell:SystemTray.IsVisible="True"
+    shell:SystemTray.Opacity="0">
+
+    <toolkit:TransitionService.NavigationInTransition>
+        <toolkit:NavigationInTransition>
+            <toolkit:NavigationInTransition.Backward>
+                <toolkit:TurnstileTransition Mode="BackwardIn" />
+            </toolkit:NavigationInTransition.Backward>
+            <toolkit:NavigationInTransition.Forward>
+                <toolkit:TurnstileTransition Mode="ForwardIn" />
+            </toolkit:NavigationInTransition.Forward>
+        </toolkit:NavigationInTransition>
+    </toolkit:TransitionService.NavigationInTransition>
+    <toolkit:TransitionService.NavigationOutTransition>
+        <toolkit:NavigationOutTransition>
+            <toolkit:NavigationOutTransition.Backward>
+                <toolkit:TurnstileTransition Mode="BackwardOut" />
+            </toolkit:NavigationOutTransition.Backward>
+            <toolkit:NavigationOutTransition.Forward>
+                <toolkit:TurnstileTransition Mode="ForwardOut" />
+            </toolkit:NavigationOutTransition.Forward>
+        </toolkit:NavigationOutTransition>
+    </toolkit:TransitionService.NavigationOutTransition>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition />
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <Grid Background="{StaticResource PhoneAccentBrush}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="20"/>
+                    <!-- SystemTray -->
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+
+                <TextBlock
+                    Grid.Row="1"
+                    Margin="0,20,0,10"
+                    FontSize="28"
+                    FontWeight="Light"
+                    Foreground="White"
+                    TextAlignment="Center"
+                    Text="LockNote" />
+            </Grid>
+
+            <Grid Height="5">
+                <Rectangle
+                    Fill="{StaticResource PhoneAccentBrush}"
+                    StrokeThickness="0" />
+                <Rectangle
+                    Fill="Black"
+                    Opacity="0.3"
+                    StrokeThickness="0" />
+            </Grid>
+        </StackPanel>
+
+        <Grid Grid.Row="1" VerticalAlignment="Bottom">
+            <Grid.RowDefinitions>
+                <RowDefinition />
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            
+            <TextBox
+                Name="NoteTextBox"
+                AcceptsReturn="True"
+                BorderThickness="0"
+                FontSize="22"
+                InputScope="Text"
+                MinHeight="480"
+                Padding="10"
+                TextWrapping="Wrap"
+                Text="{Binding Path=LocalizedResources.placeholderString, Source={StaticResource LocalizedStrings}}" />
+            <toolkit:ToggleSwitch
+                Name="ShowTextToggleSwitch"
+                Margin="4,0"
+                Grid.Row="1"
+                Checked="ShowTextToggleSwitch_Toggle"
+                Header="{Binding Path=LocalizedResources.isVisibleString, Source={StaticResource LocalizedStrings}}"
+                Unchecked="ShowTextToggleSwitch_Toggle" />
+            
+            <Grid Grid.Row="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition />
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+                
+                <Grid Background="{StaticResource PhoneAccentBrush}">
+                    <TextBlock
+                        Margin="0,20"
+                        FontSize="22"
+                        FontWeight="Light"
+                        Foreground="White"
+                        HorizontalAlignment="Center"
+                        Text="{Binding Path=LocalizedResources.addToLSString, Source={StaticResource LocalizedStrings}}"
+                        VerticalAlignment="Center" />
+                    <Rectangle
+                        Fill="Black"
+                        StrokeThickness="0"
+                        Opacity="0"
+                        Name="AddToLockScreenRectangle"
+                        ManipulationCompleted="AddToLockScreenRectangle_ManipulationCompleted"
+                        ManipulationStarted="AddToLockScreenRectangle_ManipulationStarted" />
+                </Grid>
+            </Grid>  
+        </Grid>
+
+        <Rectangle
+            Grid.Row="2"
+            Fill="{StaticResource PhoneAccentBrush}"
+            StrokeThickness="0" />
+        <Rectangle
+            Fill="Black"
+            Grid.Row="3"
+            StrokeThickness="0"
+            Opacity="0.3" />
+        
+        <Grid Grid.Row="2" Background="Transparent">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            
+            <TextBlock
+                Text="{Binding Path=LocalizedResources.helpTitleString, Source={StaticResource LocalizedStrings}}"
+                Margin="0,20"
+                FontSize="22"
+                FontWeight="Light"
+                Foreground="White"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center" />
+            <Rectangle
+                Name="HelpRectangle"
+                Fill="Black"
+                ManipulationCompleted="HelpRectangle_ManipulationCompleted"
+                ManipulationStarted="HelpRectangle_ManipulationStarted"
+                Opacity="0"
+                StrokeThickness="0" />
+
+            <TextBlock
+                Grid.Column="1"
+                Margin="0,20"
+                FontSize="22"
+                FontWeight="Light"
+                Foreground="White"
+                HorizontalAlignment="Center"
+                Text="{Binding Path=LocalizedResources.aboutString, Source={StaticResource LocalizedStrings}}"
+                VerticalAlignment="Center" />
+            <Rectangle
+                Name="AboutRectangle"
+                Grid.Column="1"
+                Fill="Black"
+                ManipulationCompleted="AboutRectangle_ManipulationCompleted"
+                ManipulationStarted="AboutRectangle_ManipulationStarted"
+                Opacity="0"
+                StrokeThickness="0" />
+        </Grid>
+    </Grid>
+    
+</phone:PhoneApplicationPage>

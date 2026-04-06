@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ResourceFlowDirection" xml:space="preserve">
+    <value>LeftToRight</value>
+  </data>
+  <data name="ResourceLanguage" xml:space="preserve">
+    <value>de</value>
+  </data>
+  <data name="sloganString" xml:space="preserve">
+    <value>Dein Text auf deinem Sperrbildschirm.</value>
+  </data>
+  <data name="aboutString" xml:space="preserve">
+    <value>Über</value>
+  </data>
+  <data name="addToLSString" xml:space="preserve">
+    <value>Sperrbildschirm aktualisieren</value>
+  </data>
+  <data name="helpString" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="addedMsgString" xml:space="preserve">
+    <value>Die Notiz wurde zum Sperrbildschirm hinzugefügt!</value>
+  </data>
+  <data name="addedMsgTitleString" xml:space="preserve">
+    <value>Fertig!</value>
+  </data>
+  <data name="aboutTitleString" xml:space="preserve">
+    <value>Infos</value>
+  </data>
+  <data name="appTitleString" xml:space="preserve">
+    <value>LockNote für Windows Phone</value>
+  </data>
+  <data name="helpButtonString" xml:space="preserve">
+    <value>Sperrbildschirm-Einstellungen</value>
+  </data>
+  <data name="helpString1" xml:space="preserve">
+    <value>1. Navigiere zu den Sperrbildschirm-EInstellungen.</value>
+  </data>
+  <data name="helpString2" xml:space="preserve">
+    <value>2. Rolle runter zu "Benachrichtigungen" und klicke auf das Feld unter "App für detaillierte Statusanzeige auswählen".</value>
+  </data>
+  <data name="helpString3" xml:space="preserve">
+    <value>3. Wähle LockNote.</value>
+  </data>
+  <data name="helpTitleString" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="otherAppsString" xml:space="preserve">
+    <value>Weitere Apps</value>
+  </data>
+  <data name="firstStartContentString" xml:space="preserve">
+    <value>Es scheint, als wäre dies das erste Mal, dass du LockNote startest. Aus diesem Grund wird empfohlen, das Tutorial zu lesen, um Probleme mit der App zu vermeiden.</value>
+  </data>
+  <data name="firstStartTitleString" xml:space="preserve">
+    <value>Erster Start</value>
+  </data>
+  <data name="isVisibleString" xml:space="preserve">
+    <value>Text anzeigen</value>
+  </data>
+  <data name="offString" xml:space="preserve">
+    <value>Aus</value>
+  </data>
+  <data name="onString" xml:space="preserve">
+    <value>An</value>
+  </data>
+  <data name="offMsgContentString" xml:space="preserve">
+    <value>LockNote wurde erfolgreich deaktiviert.</value>
+  </data>
+  <data name="offMsgTitleString" xml:space="preserve">
+    <value>LockNote deaktiviert</value>
+  </data>
+  <data name="onMsgContentString" xml:space="preserve">
+    <value>LockNote wurde erfolgreich aktiviert.</value>
+  </data>
+  <data name="onMsgTitleString" xml:space="preserve">
+    <value>LockNote aktiviert</value>
+  </data>
+  <data name="apiContentString1" xml:space="preserve">
+    <value>Eine andere App möchte</value>
+  </data>
+  <data name="apiContentString2" xml:space="preserve">
+    <value>als Sperrbildschirm-Text festlegen. Zulassen?</value>
+  </data>
+  <data name="apiTitleString" xml:space="preserve">
+    <value>API-Anfrage erlauben?</value>
+  </data>
+  <data name="placeholderString" xml:space="preserve">
+    <value>Text eingeben...</value>
+  </data>
+</root>

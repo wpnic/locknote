@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<VoiceCommands xmlns="http://schemas.microsoft.com/voicecommands/1.0">
+  <CommandSet xml:lang="de">
+    <CommandPrefix>LockNote</CommandPrefix>
+    <Example>LockNote deaktivieren</Example>
+
+    <Command Name="deaktivieren">
+      <Example>deaktivieren</Example>
+      <ListenFor>deaktivieren</ListenFor>
+      <ListenFor>ausschalten</ListenFor>
+      <Feedback>LockNote wird deaktiviert...</Feedback>
+      <Navigate Target="MainPage.xaml?cmd=off"/>
+    </Command>
+
+    <Command Name="aktivieren">
+      <Example>aktivieren</Example>
+      <ListenFor>aktivieren</ListenFor>
+      <ListenFor>einschalten</ListenFor>
+      <Feedback>LockNote wird aktiviert...</Feedback>
+      <Navigate Target="MainPage.xaml?cmd=on"/>
+    </Command>
+    
+  </CommandSet>
+
+  <CommandSet xml:lang="en">
+    <CommandPrefix>LockNote</CommandPrefix>
+    <Example>LockNote off</Example>
+
+    <Command Name="off">
+      <Example>off</Example>
+      <ListenFor>off</ListenFor>
+      <Feedback>Deactivating LockNote...</Feedback>
+      <Navigate Target="MainPage.xaml?cmd=off"/>
+    </Command>
+
+    <Command Name="on">
+      <Example>on</Example>
+      <ListenFor>on</ListenFor>
+      <Feedback>Activating LockNote...</Feedback>
+      <Navigate Target="MainPage.xaml?cmd=on"/>
+    </Command>
+
+  </CommandSet>
+</VoiceCommands>
